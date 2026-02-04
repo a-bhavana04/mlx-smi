@@ -2,6 +2,7 @@
 
 MLX-SMI is a **macOS menu bar utility** that monitors local system + ML inference–relevant telemetry **safely**, with a conservative sampling rate and graceful degradation when metrics are unavailable.
 
+![MLX-SMI menu bar demo](demo.png)
 ## Features
 
 - **Memory (Unified Memory + pressure proxy)**
